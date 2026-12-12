@@ -166,5 +166,9 @@
     "languages": "js",
     "type": "library",
     "version": "0.52.0"
+  },
+  "resolutions": {
+    "release-it/lodash": "^4.18.1",
+    "@expo/metro-config/postcss": "^8.5.23"
   }
 }
